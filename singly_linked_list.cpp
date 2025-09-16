@@ -6,7 +6,7 @@ class Node{
     int data;
     Node *next;
 
-    Node(int data) {
+    Node(int data) {z
         this -> data = data;
         this -> next = NULL;
     }
@@ -27,19 +27,21 @@ void print1(Node* &head){
 
     }
     
+
     cout<<endl;
 }
-void InsertAtTail(Node* &tail , int d){
-    
-}
+
 
 int main(){
     Node* node1 = new Node(10);
-    cout << node1 -> data << endl;
-    cout << node1 -> next << endl;
+    Node* node2 = new Node(20);
+    Node * node3 = new Node(30);
 
+    node1 -> next = node2;
+    node2 -> next = node3;
     Node * head = node1;
     InsertAtHead(head , 12);
+    print1(node1);
     return 0;
 }
 

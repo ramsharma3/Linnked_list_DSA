@@ -96,7 +96,7 @@ Node * convertarrintoll(int *arr , int n){
 
 
 
-Node * sorting_ll(Node * head){
+struct Node* quickSort(struct Node* head){
     int count0 = 0;
     int count1 = 0;
     int count2 = 0;
